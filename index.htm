@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Saya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        utama: '#165DFF',
+                        sekunder: '#36CFC9',
+                        gelap: '#1D2129',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .bayangan {
+                box-shadow: 0 10px 30px -5px rgba(22, 93, 255, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gelap bg-gray-50">
+
+    <!-- Navigasi -->
+    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 py-4 px-6 md:px-16 flex justify-between items-center bayangan">
+        <a href="#" class="text-utama font-bold text-2xl">WebSaya</a>
+        <div class="hidden md:flex gap-8">
+            <a href="#beranda" class="font-medium hover:text-utama transition">Beranda</a>
+            <a href="#tentang" class="font-medium hover:text-utama transition">Tentang</a>
+            <a href="#layanan" class="font-medium hover:text-utama transition">Layanan</a>
+            <a href="#kontak" class="font-medium hover:text-utama transition">Kontak</a>
+        </div>
+        <button class="md:hidden text-gelap text-xl">
+            <i class="fa fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Bagian Beranda -->
+    <section id="beranda" class="min-h-screen flex items-center px-6 md:px-16 pt-20 bg-gradient-to-br from-blue-50 to-cyan-50">
+        <div class="grid md:grid-cols-2 gap-10 items-center w-full">
+            <div class="order-2 md:order-1">
+                <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold leading-tight text-gelap">
+                    Selamat Datang di <span class="text-utama">Website Saya</span>
+                </h1>
+                <p class="text-gray-600 text-lg mt-4 mb-8">
+                    Tempat terbaik untuk menampilkan profil, usaha, atau karya kamu secara online dengan tampilan modern dan cepat.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#kontak" class="bg-utama hover:bg-utama/90 text-white px-8 py-3 rounded-lg font-semibold transition bayangan">
+                        Hubungi Saya
+                    </a>
+                    <a href="#tentang" class="border-2 border-utama text-utama hover:bg-utama/5 px-8 py-3 rounded-lg font-semibold transition">
+                        Pelajari Lebih Lanjut
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="w-[280px] h-[280px] md:w-[400px] md:h-[400px] rounded-full bg-gradient-to-tr from-utama to-sekunder flex items-center justify-center bayangan">
+                    <div class="w-[90%] h-[90%] rounded-full bg-white flex items-center justify-center overflow-hidden">
+                        <img src="https://picsum.photos/id/1012/600/600" alt="Gambar Utama" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang -->
+    <section id="tentang" class="py-20 px-6 md:px-16 bg-white">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-gelap mb-2">Tentang Kami</h2>
+            <div class="w-20 h-1 bg-utama mx-auto mb-6"></div>
+            <p class="text-gray-600">Kami berkomitmen memberikan tampilan terbaik dan pengalaman yang nyaman bagi setiap pengunjung.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
+            <div class="rounded-2xl overflow-hidden bayangan">
+                <img src="https://picsum.photos/id/1018/600/400" alt="Tentang Kami" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-4">Solusi Digital Terbaik</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Website ini dirancang agar terlihat bagus di HP, tablet, maupun komputer. Desainnya bersih, cepat, dan mudah dinavigasi. Cocok untuk profil pribadi, bisnis, atau portofolio karya.
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Dibangun dengan teknologi terbaru agar aman dan selalu siap diakses kapan saja.
+                </p>
+                <ul class="space-y-2">
+                    <li class="flex items-center gap-2 text-gray-700"><i class="fa fa-check-circle text-utama"></i> Tampilan Modern</li>
+                    <li class="flex items-center gap-2 text-gray-700"><i class="fa fa-check-circle text-utama"></i> Responsif di Semua Layar</li>
+                    <li class="flex items-center gap-2 text-gray-700"><i class="fa fa-check-circle text-utama"></i> Cepat & Aman</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Layanan -->
+    <section id="layanan" class="py-20 px-6 md:px-16 bg-gray-50">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-gelap mb-2">Layanan Kami</h2>
+            <div class="w-20 h-1 bg-utama mx-auto mb-6"></div>
+            <p class="text-gray-600">Berbagai layanan yang kami sediakan untuk kebutuhan Anda</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <!-- Kartu 1 -->
+            <div class="bg-white p-8 rounded-2xl bayangan hover:translate-y-[-8px] transition-all duration-300">
+                <div class="w-14 h-14 bg-utama/10 text-utama rounded-lg flex items-center justify-center text-2xl mb-5">
+                    <i class="fa fa-laptop"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Desain Web</h3>
+                <p class="text-gray-600">Membuat tampilan website yang menarik, rapi, dan sesuai identitas usaha Anda.</p>
+            </div>
+
+            <!-- Kartu 2 -->
+            <div class="bg-white p-8 rounded-2xl bayangan hover:translate-y-[-8px] transition-all duration-300">
+                <div class="w-14 h-14 bg-sekunder/10 text-sekunder rounded-lg flex items-center justify-center text-2xl mb-5">
+                    <i class="fa fa-paint-brush"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Desain Grafis</h3>
+                <p class="text-gray-600">Pembuatan logo, banner, dan materi promosi yang profesional dan memikat.</p>
+            </div>
+
+            <!-- Kartu 3 -->
+            <div class="bg-white p-8 rounded-2xl bayangan hover:translate-y-[-8px] transition-all duration-300">
+                <div class="w-14 h-14 bg-utama/10 text-utama rounded-lg flex items-center justify-center text-2xl mb-5">
+                    <i class="fa fa-line-chart"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Digital Marketing</h3>
+                <p class="text-gray-600">Strategi pemasaran online untuk meningkatkan jangkauan dan penjualan produk.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak -->
+    <section id="kontak" class="py-20 px-6 md:px-16 bg-white">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-gelap mb-2">Hubungi Kami</h2>
+            <div class="w-20 h-1 bg-utama mx-auto mb-6"></div>
+            <p class="text-gray-600">Silakan isi formulir di bawah ini atau hubungi kontak yang tersedia</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+            <div class="space-y-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-utama/10 text-utama rounded-full flex items-center justify-center text-lg">
+                        <i class="fa fa-map-marker"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Alamat</h4>
+                        <p class="text-gray-600">Pekanbaru, Riau, Indonesia</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-utama/10 text-utama rounded-full flex items-center justify-center text-lg">
+                        <i class="fa fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Telepon</h4>
+                        <p class="text-gray-600">+62 812 3456 7890</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-utama/10 text-utama rounded-full flex items-center justify-center text-lg">
+                        <i class="fa fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Email</h4>
+                        <p class="text-gray-600">info@websaya.com</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="w-10 h-10 rounded-full bg-utama/10 text-utama hover:bg-utama hover:text-white flex items-center justify-center transition"><i class="fa fa-facebook"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-utama/10 text-utama hover:bg-utama hover:text-white flex items-center justify-center transition"><i class="fa fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-utama/10 text-utama hover:bg-utama hover:text-white flex items-center justify-center transition"><i class="fa fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <form class="space-y-4">
+                <input type="text" placeholder="Nama Lengkap" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-utama focus:border-transparent">
+                <input type="email" placeholder="Email Anda" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-utama focus:border-transparent">
+                <textarea rows="4" placeholder="Pesan Anda..." class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-utama focus:border-transparent"></textarea>
+                <button type="submit" class="w-full bg-utama hover:bg-utama/90 text-white py-3 rounded-lg font-semibold transition bayangan">
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gelap text-white py-10 px-6 md:px-16 text-center">
+        <p>&copy; 2026 Website Saya. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
